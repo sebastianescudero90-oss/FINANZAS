@@ -1,0 +1,1652 @@
+{
+  "sourcePath": "C:/Users/sescudero/Downloads/PLANEADOR MENSUAL 2026.xlsx",
+  "monthlySheets": [
+    {
+      "sheetName": "ENE",
+      "displayMonth": "Enero",
+      "periodStartDate": null,
+      "periodEndDate": null,
+      "sections": {
+        "incomes": [
+          {
+            "name": "Jan-15",
+            "date": "$1,404,840",
+            "expected": 755016,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Jan-20",
+            "date": "$750,000",
+            "expected": 750000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Jan-30",
+            "date": "$1,404,840",
+            "expected": 879564,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Feb-6",
+            "date": "$210,000",
+            "expected": 210000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Jan-25",
+            "date": "$200,000",
+            "expected": 200000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Feb-3",
+            "date": "$200,000",
+            "expected": 200000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Jan-28",
+            "date": "$366,480",
+            "expected": 368128,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Jan-19",
+            "date": "$116,244",
+            "expected": 116244,
+            "real": null,
+            "financialMonthStart": null
+          }
+        ],
+        "plannedPayments": [
+          {
+            "name": "Jan-15",
+            "date": "$250,000",
+            "budget": 250000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Jan-17",
+            "date": "$49,900",
+            "budget": 49900,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Jan-17",
+            "date": "$20,000",
+            "budget": 20000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Feb-6",
+            "date": "$210,000",
+            "budget": 210000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Feb-3",
+            "date": "$109,900",
+            "budget": 109900,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Jan-31",
+            "date": "$48,000",
+            "budget": 48000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Jan-30",
+            "date": "$178,749",
+            "budget": 178749,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "monthlyBudgetItems": [
+          {
+            "name": "DESCRIPCIÓN",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferencia a papá",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "compra de flautas el viernes en la noche",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "parquedero en molinos sabado en la mañana",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Desayuno en isla del mol del exito",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Salud de nelly, transferi 180, lo de mama y papa",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "compra de pintura y lija en la 76",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferencia a novia gastos arrendamiento",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferencia a Delio",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Parqueadero en molinos viernes en la tarde gym",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Alitas de condoriwings viernes en la noches",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago de plan celular desde la app",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Compra en la tienda de sanduches, leche y milo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "compra de dos desodorantes y seda dental",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Tanqueda el sabado en la mañana",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Lavada de la moto full el sabado al medio día",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Anticipo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Pagado por PSE desde la oficina",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago en endoso seguro credito",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "4 ensaladas",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "1 ensalada",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "segundo pago",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Droga para la gripa novia",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Balet parking en el poblado",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Debito automatico",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pagada con la tc",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferencia a mi novia",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Cena en relato",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "transferenvia a DELIO",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Desayuno morcilla en sabaneta",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "transferencia a mamá",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago TC de comida KFC",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago TC, tambien pague con la tarjeta",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "consignado tarjeta pluxxe",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "TRNSFERENCIA A PAPA",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "savingsItems": [],
+        "debtItems": [],
+        "transactions": []
+      },
+      "formulas": {
+        "incomeExpectedTotal": 3478952,
+        "incomeRealTotal": 0,
+        "plannedPaymentsBudget": 866549,
+        "plannedPaymentsReal": 0,
+        "monthlyBudgetBudget": 0,
+        "monthlyBudgetReal": 0,
+        "savingsBudget": 0,
+        "savingsReal": 0,
+        "debtsBudget": 0,
+        "debtsReal": 0,
+        "totalExpensesBudget": 0,
+        "totalExpensesReal": 0,
+        "availableToSpend": 0,
+        "availableToBudget": 0
+      },
+      "charts": {
+        "topSpending": [],
+        "balanceDaily": [],
+        "expenseBreakdown": []
+      }
+    },
+    {
+      "sheetName": "FEB",
+      "displayMonth": "Febrero",
+      "periodStartDate": null,
+      "periodEndDate": null,
+      "sections": {
+        "incomes": [
+          {
+            "name": "Feb-15",
+            "date": "$1,521,084",
+            "expected": 879564,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Feb-20",
+            "date": "$750,000",
+            "expected": 750000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Feb-28",
+            "date": "$1,521,084",
+            "expected": 1105883,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Mar-6",
+            "date": "$210,000",
+            "expected": 210000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Feb-28",
+            "date": "$211,000",
+            "expected": 211000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Feb-19",
+            "date": "$1,000,000",
+            "expected": 1000000,
+            "real": null,
+            "financialMonthStart": null
+          }
+        ],
+        "plannedPayments": [
+          {
+            "name": "Feb-15",
+            "date": "$300,000",
+            "budget": 300000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Feb-17",
+            "date": "$49,900",
+            "budget": 49900,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Feb-13",
+            "date": "2000-01-01",
+            "budget": 0,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Mar-6",
+            "date": "$210,000",
+            "budget": 210000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Mar-3",
+            "date": "$119,900",
+            "budget": 119900,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Feb-27",
+            "date": "2000-01-01",
+            "budget": 0,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Feb-13",
+            "date": "$178,744",
+            "budget": 178744,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "monthlyBudgetItems": [
+          {
+            "name": "DESCRIPCIÓN",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Lasaña en montolivo en arkadia TC",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Galletas Braun arkadia con dos tintos TC",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Compra de ingredientes para perros calientes TC",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "transferencia a Isabela 320, me quedan 20 efectivo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferí 180 de los 3",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "flores en semana",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago con TC",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferencia a papá",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferencia a novia, ella me dio el efectivo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Desayuno, empanadas y arepas con carne",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Parking - diligencia en el transito",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "compra de papitas de limon en la oficina",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago por app tigo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Tanqueada en primax de ASTECO viernes",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "2 Flautas para cenar",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "cocacola en tienda para mi novia",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago de papitas de limón ASTECO",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pagado por pse",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Excedente para lubricante",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Pastas de freno delanteras",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Pastas de freno traseras",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Parte del lubricante",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "salida a SAN FELIX",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "SE GUARDA EN BOLSILLO",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Desayuno en rana brava",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "ahorro de 1M de mi novia se guarda en bolsillo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Almuerzo casero con suegros",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "debito automatico incremento de 10 mil",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Almuerzo casero con novia en las negras",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Gastos de alimentacion en el glamping",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago a TC NU de tanqueada",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "TARJETA PLUXE",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "se guardan en bolsillo bancolombia",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "savingsItems": [],
+        "debtItems": [],
+        "transactions": []
+      },
+      "formulas": {
+        "incomeExpectedTotal": 4156447,
+        "incomeRealTotal": 0,
+        "plannedPaymentsBudget": 858544,
+        "plannedPaymentsReal": 0,
+        "monthlyBudgetBudget": 0,
+        "monthlyBudgetReal": 0,
+        "savingsBudget": 0,
+        "savingsReal": 0,
+        "debtsBudget": 0,
+        "debtsReal": 0,
+        "totalExpensesBudget": 0,
+        "totalExpensesReal": 0,
+        "availableToSpend": 0,
+        "availableToBudget": 0
+      },
+      "charts": {
+        "topSpending": [],
+        "balanceDaily": [],
+        "expenseBreakdown": []
+      }
+    },
+    {
+      "sheetName": "MAR",
+      "displayMonth": "Marzo",
+      "periodStartDate": null,
+      "periodEndDate": null,
+      "sections": {
+        "incomes": [
+          {
+            "name": "Mar-13",
+            "date": "$1,642,548",
+            "expected": 1056358,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Mar-21",
+            "date": "$750,000",
+            "expected": 750000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Mar-30",
+            "date": "$1,642,548",
+            "expected": 1056360,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Apr-10",
+            "date": "$210,000",
+            "expected": 210000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Mar-30",
+            "date": "$211,000",
+            "expected": 211000,
+            "real": null,
+            "financialMonthStart": null
+          }
+        ],
+        "plannedPayments": [
+          {
+            "name": "Mar-13",
+            "date": "$350,000",
+            "budget": 350000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Mar-13",
+            "date": "$53,900",
+            "budget": 53900,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Mar-14",
+            "date": "$48,000",
+            "budget": 48000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Apr-7",
+            "date": "$210,000",
+            "budget": 210000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Apr-1",
+            "date": "$208,000",
+            "budget": 208000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Mar-27",
+            "date": "$178,744",
+            "budget": 178744,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "monthlyBudgetItems": [
+          {
+            "name": "DESCRIPCIÓN",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago boleta rifa JULIO asteco",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Compra de medicamentos para la tos",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Lavada de moto",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferencia a papá para el mercado",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Transferi 180 de todos",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Cafe juan Valdez en FABRICATO",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Tanqueada en zamora despues de almuerzo marian",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Gastos de la cita medica pagado a mamá",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "compra de desodorantes en D1 con TC",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Desayuno de hueevos rancheros depues de examen",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "jugos de naranja y sandiwch en unidad deportiva",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Almuerzo en viva bowl vinagreta TC",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Tanqueda primax para ir a san antonio de pereira",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Gafas en San Antonio de Pereira",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Jugo de mango, brownie y sandiwch",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Parking en molinos para almorzar en frisby",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Aporte para compra de tenis a mi novia",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Aporte para compra de choripanes",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Parking en molinos para comer hoy",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "750 metidos en bolsillo bancolombia",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "pago desde la app",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "REVISION MOTO 12 KM",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "PAGADO POR PSE",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Corte de cabello + cera para peinar",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Almuerzo en lo exquisito del mar",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Pago de la TC NU tanqueada en primax de zamora",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "compra de lociones en viva",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "al bolsillo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "al bolsillo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "al bolsillo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Debito automatico",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Cobro de Anualidad - Debito automatico",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Cena en arepa pepa, una arepa y salchipapas",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Baño luna",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "tarjeta pluxxe",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "savingsItems": [],
+        "debtItems": [],
+        "transactions": []
+      },
+      "formulas": {
+        "incomeExpectedTotal": 3283718,
+        "incomeRealTotal": 0,
+        "plannedPaymentsBudget": 1048644,
+        "plannedPaymentsReal": 0,
+        "monthlyBudgetBudget": 0,
+        "monthlyBudgetReal": 0,
+        "savingsBudget": 0,
+        "savingsReal": 0,
+        "debtsBudget": 0,
+        "debtsReal": 0,
+        "totalExpensesBudget": 0,
+        "totalExpensesReal": 0,
+        "availableToSpend": 0,
+        "availableToBudget": 0
+      },
+      "charts": {
+        "topSpending": [],
+        "balanceDaily": [],
+        "expenseBreakdown": []
+      }
+    },
+    {
+      "sheetName": "ABR",
+      "displayMonth": "Abril",
+      "periodStartDate": null,
+      "periodEndDate": null,
+      "sections": {
+        "incomes": [
+          {
+            "name": "Apr-15",
+            "date": "$1,642,548",
+            "expected": 1056358,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Apr-21",
+            "date": "$750,000",
+            "expected": 750000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Apr-30",
+            "date": "$1,642,548",
+            "expected": 1056358,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "May-8",
+            "date": "$210,000",
+            "expected": 210000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Apr-30",
+            "date": "$211,000",
+            "expected": 211000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Apr-30",
+            "date": "$280,000",
+            "expected": 280000,
+            "real": null,
+            "financialMonthStart": null
+          }
+        ],
+        "plannedPayments": [
+          {
+            "name": "Apr-15",
+            "date": "$350,000",
+            "budget": 350000,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Apr-18",
+            "date": "$53,900",
+            "budget": 53900,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Apr-15",
+            "date": "$20,000",
+            "budget": 0,
+            "real": 20000,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "May-8",
+            "date": "$210,000",
+            "budget": 0,
+            "real": 210000,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "May-1",
+            "date": "$119,900",
+            "budget": 0,
+            "real": 119900,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Apr-27",
+            "date": "$178,744",
+            "budget": 178744,
+            "real": 0,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Apr-30",
+            "date": "$20,000",
+            "budget": 0,
+            "real": 20000,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "monthlyBudgetItems": [
+          {
+            "name": "DESCRIPCIÓN",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "al bolsillo",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Pago por PSE",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Purgante luna",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Pago TC almuerzon señor wok suegros",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "transferi 200 de papa mama y mios",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "soda en 8 piso molinos para mi novia",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Parking en molinos",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Desayuno con novia en mol del exito",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Tanqueda en colibri belen con novia CON TC",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Compra en Didi con TC de alitas MALUCAS",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "AL BOLSILLO",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Tranferi a papa",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "comida tacos en mi casa con mi novia y papas",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Pagado desde app TIGO",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "savingsItems": [],
+        "debtItems": [],
+        "transactions": []
+      },
+      "formulas": {
+        "incomeExpectedTotal": 3563716,
+        "incomeRealTotal": 0,
+        "plannedPaymentsBudget": 582644,
+        "plannedPaymentsReal": 369900,
+        "monthlyBudgetBudget": 0,
+        "monthlyBudgetReal": 0,
+        "savingsBudget": 0,
+        "savingsReal": 0,
+        "debtsBudget": 0,
+        "debtsReal": 0,
+        "totalExpensesBudget": 0,
+        "totalExpensesReal": 0,
+        "availableToSpend": 0,
+        "availableToBudget": 0
+      },
+      "charts": {
+        "topSpending": [],
+        "balanceDaily": [],
+        "expenseBreakdown": []
+      }
+    },
+    {
+      "sheetName": "MAY",
+      "displayMonth": "Mayo",
+      "periodStartDate": null,
+      "periodEndDate": null,
+      "sections": {
+        "incomes": [
+          {
+            "name": "May-15",
+            "date": "$1,642,548",
+            "expected": 1056358,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "May-21",
+            "date": "$750,000",
+            "expected": 750000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "May-30",
+            "date": "$1,642,548",
+            "expected": 1056358,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "Jun-5",
+            "date": "$210,000",
+            "expected": 210000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "May-31",
+            "date": "$211,000",
+            "expected": 211000,
+            "real": null,
+            "financialMonthStart": null
+          },
+          {
+            "name": "May-31",
+            "date": "$280,000",
+            "expected": 280000,
+            "real": null,
+            "financialMonthStart": null
+          }
+        ],
+        "plannedPayments": [
+          {
+            "name": "May-15",
+            "date": "$350,000",
+            "budget": 0,
+            "real": 350000,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "May-23",
+            "date": "$53,900",
+            "budget": 0,
+            "real": 53900,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "May-16",
+            "date": "$20,000",
+            "budget": 0,
+            "real": 20000,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Jun-6",
+            "date": "$210,000",
+            "budget": 0,
+            "real": 210000,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "Jun-1",
+            "date": "$119,900",
+            "budget": 0,
+            "real": 119900,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "May-27",
+            "date": "$178,744",
+            "budget": 0,
+            "real": 178744,
+            "difference": null,
+            "completed": false
+          },
+          {
+            "name": "May-30",
+            "date": "$20,000",
+            "budget": 0,
+            "real": 20000,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "monthlyBudgetItems": [
+          {
+            "name": "DESCRIPCIÓN",
+            "date": null,
+            "budget": null,
+            "real": null,
+            "difference": null,
+            "completed": false
+          }
+        ],
+        "savingsItems": [],
+        "debtItems": [],
+        "transactions": []
+      },
+      "formulas": {
+        "incomeExpectedTotal": 3563716,
+        "incomeRealTotal": 0,
+        "plannedPaymentsBudget": 0,
+        "plannedPaymentsReal": 952544,
+        "monthlyBudgetBudget": 0,
+        "monthlyBudgetReal": 0,
+        "savingsBudget": 0,
+        "savingsReal": 0,
+        "debtsBudget": 0,
+        "debtsReal": 0,
+        "totalExpensesBudget": 0,
+        "totalExpensesReal": 0,
+        "availableToSpend": 0,
+        "availableToBudget": 0
+      },
+      "charts": {
+        "topSpending": [],
+        "balanceDaily": [],
+        "expenseBreakdown": []
+      }
+    }
+  ]
+}

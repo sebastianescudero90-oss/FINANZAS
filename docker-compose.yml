@@ -1,0 +1,13 @@
+services:
+  mis-finanzas:
+    build: .
+    ports:
+      - "4000:4000"
+    environment:
+      HOST: 0.0.0.0
+      PORT: 4000
+      DATABASE_PATH: /app/data/finance.db
+      JWT_SECRET: change-this-secret-before-production
+    volumes:
+      - ./data:/app/data
+    restart: unless-stopped

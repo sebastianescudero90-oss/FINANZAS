@@ -1,0 +1,7 @@
+node_modules
+build
+dist
+logs
+.env
+finanzas-personales-source.zip
+npm-debug.log
